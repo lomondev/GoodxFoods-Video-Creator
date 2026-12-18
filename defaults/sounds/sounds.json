@@ -1,0 +1,244 @@
+{
+ "sounds": [
+  {
+   "file": "music-bright-acoustic.mp3",
+   "use": "music",
+   "title": "Sunbeams Through the Orchard",
+   "author": "Echo_Media",
+   "page": "https://pixabay.com/music/happy-childrens-tunes-sunbeams-through-the-orchard-277315/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-chime.mp3",
+   "use": "chime",
+   "title": "Dream Chime",
+   "author": "humordome",
+   "page": "https://pixabay.com/sound-effects/musical-dream-chime-452820/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "ambience-market.mp3",
+   "use": "ambience-market",
+   "title": "Market environment",
+   "author": "freesound_community",
+   "page": "https://pixabay.com/sound-effects/city-market-environment-77214/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "ambience-night-home.mp3",
+   "use": "ambience-night",
+   "title": "Night atmosphere with crickets",
+   "author": "Schorsch1964",
+   "page": "https://pixabay.com/sound-effects/nature-night-atmosphere-with-crickets-374652/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "music-playful-giggles.mp3",
+   "use": "music-playful",
+   "title": "Sunlit Giggles",
+   "author": "VitMatNotes",
+   "page": "https://pixabay.com/music/happy-childrens-tunes-sunlit-giggles-569406/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-pop.mp3",
+   "use": "pop",
+   "title": "Pop Cartoon",
+   "author": "CreatorsHome",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-pop-cartoon-328167/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-bubble-pop.mp3",
+   "use": "thought-bubble",
+   "title": "Bubble Pop 06",
+   "author": "Universfield",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-bubble-pop-06-351337/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-pencil.mp3",
+   "use": "write",
+   "title": "Pencil writing ASMR",
+   "author": "DRAGON-STUDIO",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-pencil-writing-asmr-401726/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-slide-down.mp3",
+   "use": "comic-tired",
+   "title": "Whistle Slide Down 04",
+   "author": "Universfield",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-whistle-slide-down-04-352454/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-tap.mp3",
+   "use": "phone-tap",
+   "title": "UI Tap Soft Short",
+   "author": "SoundShelfStudio",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-ui-tap-soft-short-514599/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-boing.mp3",
+   "use": "comic-confused",
+   "title": "Funny Boing Flexatone Wobble",
+   "author": "Universfield",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-funny-boing-flexatone-wobble-352710/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-twinkle.mp3",
+   "use": "glow",
+   "title": "Magic Twinkle",
+   "author": "Universfield",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-magic-twinkle-244951/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-typing.mp3",
+   "use": "phone-typing",
+   "title": "Typing phone",
+   "author": "freesound_community",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-typingphone-101683/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-ding.mp3",
+   "use": "success",
+   "title": "Ding SFX",
+   "author": "DRAGON-STUDIO",
+   "page": "https://pixabay.com/sound-effects/technology-ding-sfx-472366/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-key-lock.mp3",
+   "use": "lock",
+   "title": "Turning key in the door lock",
+   "author": "audiopapkin",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-turning-key-in-the-door-lock-304969/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-paper-bag.mp3",
+   "use": "bag",
+   "title": "Paper Bag - Rustling Through it 1",
+   "author": "DOBCommunications",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-paper-bag-rustling-through-it-1-284814/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-dishes.mp3",
+   "use": "eat",
+   "title": "Dishes Clink",
+   "author": "Irhouen",
+   "page": "https://pixabay.com/sound-effects/household-dishes-clink-189725/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-wind-chime.mp3",
+   "use": "wind-chime",
+   "title": "Wind Chimes",
+   "author": "freesound_community",
+   "page": "https://pixabay.com/sound-effects/musical-wind-chimes-37762/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "sfx-whoosh.mp3",
+   "use": "transition",
+   "title": "Slow Swoosh",
+   "author": "Universfield",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-slow-swoosh-567191/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-10-28"
+  },
+  {
+   "file": "music-gxf-food-funk.mp3",
+   "use": "music-goodsxfoods",
+   "title": "Food",
+   "author": "prettyjohn1",
+   "page": "https://pixabay.com/music/funk-food-503901/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-11-10"
+  },
+  {
+   "file": "sfx-party-popper.mp3",
+   "use": "party-popper",
+   "title": "Party popper - light pop",
+   "author": "cartoon_music",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-party-popper-light-pop-508699/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-11-10"
+  },
+  {
+   "file": "sfx-party-horn.mp3",
+   "use": "party-horn",
+   "title": "Birthday Party Horn",
+   "author": "Universfield",
+   "page": "https://pixabay.com/sound-effects/film-special-effects-birthday-party-horn-250238/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-11-10"
+  },
+  {
+   "file": "sfx-tada.mp3",
+   "use": "tada",
+   "title": "Tada Fanfare A",
+   "author": "freesound_community",
+   "page": "https://pixabay.com/sound-effects/musical-tada-fanfare-a-6313/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-11-10"
+  },
+  {
+   "file": "sfx-yay.mp3",
+   "use": "yay",
+   "title": "yay",
+   "author": "freesound_community",
+   "page": "https://pixabay.com/sound-effects/people-yay-6326/",
+   "license": "Pixabay Content License",
+   "content_id": false,
+   "added": "2026-11-10"
+  }
+ ]
+}

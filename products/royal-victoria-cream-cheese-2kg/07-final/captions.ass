@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Noto Sans Lao,40,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,4,1,2,44,44,230,1
+Style: Title,Noto Sans Lao,54,&H00FFFFFF,&H00FFFFFF,&H00226B3F,&H96000000,-1,0,0,0,100,100,0,0,3,16,0,8,40,40,150,1
+Style: Card,Noto Sans Lao,46,&H0000D7FF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,3,14,0,8,50,50,360,1
+Style: Src,Noto Sans Lao,22,&H00F0F0F0,&H00FFFFFF,&H00141414,&H8C000000,0,0,0,0,100,100,0,0,3,6,0,8,40,40,110,1
+Style: AI,Noto Sans Lao,18,&H00D0D0D0,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,2,0,3,24,24,40,1
+Style: CTA,Noto Sans Lao,58,&H00FFFFFF,&H00FFFFFF,&H00226B3F,&H96000000,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:03.60,Title,,0,0,0,,{\fad(150,250)}ຄຣີມຊີສ 2 ກິໂລ\Nຫຼາຍໂພດບໍ່?
+Dialogue: 0,0:00:00.00,0:00:56.00,AI,,0,0,0,,ພາບປະກອບສ້າງດ້ວຍ AI (ລວມທັງຮູບກ່ອງ)
+Dialogue: 2,0:00:06.10,0:00:09.60,Card,,0,0,0,,{\fad(200,200)}Royal Victoria · Australia\N2 kg
+Dialogue: 2,0:00:06.10,0:00:09.60,Src,,0,0,0,,{\fad(200,200)}ຂໍ້ມູນ: Redman Shop (Royal Victoria Cream Cheese)
+Dialogue: 2,0:00:09.80,0:00:13.70,Card,,0,0,0,,{\fad(200,200)}ນົມ · ຄຣີມ · ເກືອ\Nສານໃຫ້ຄວາມຄົງຕົວ
+Dialogue: 2,0:00:09.80,0:00:13.70,Src,,0,0,0,,{\fad(200,200)}Redman Shop · ສ່ວນປະກອບຕາມຄຳອະທິບາຍສິນຄ້າ
+Dialogue: 2,0:00:14.00,0:00:17.20,Src,,0,0,0,,{\fad(200,200)}"fresh white firm bodied cheese" · Redman Shop
+Dialogue: 2,0:00:29.30,0:00:32.90,Src,,0,0,0,,{\fad(200,200)}ການໃຊ້ງານ: ທາເຂົ້າຈີ່ ແຄັກເກີ ຊີສເຄັກ ໄອຊິງ · Redman Shop
+Dialogue: 2,0:00:37.00,0:00:40.10,Card,,0,0,0,,{\fad(200,200)}ມີສ່ວນປະກອບຂອງນົມ
+Dialogue: 2,0:00:37.00,0:00:40.10,Src,,0,0,0,,{\fad(200,200)}ເຮັດຈາກນົມ ແລະ ຄຣີມ · Redman Shop
+Dialogue: 3,0:00:40.40,0:00:56.00,CTA,,0,0,0,,{\fad(250,0)}goodsxfoods.com\Nໂທ 020 5544 9973\Nຂາຍຍົກ · ຂາຍຍ່ອຍ
+Dialogue: 2,0:00:40.40,0:00:56.00,Src,,0,0,0,,{\fad(200,200)}ຂໍ້ມູນສິນຄ້າ: redmanshop.com · ຂະໜາດ 2 kg ຈາກ GoodsxFoods
+Dialogue: 1,0:00:00.40,0:00:05.65,Cap,,0,0,0,,ຄຣີມຊີສ 2 ກິໂລ ຫຼາຍໂພດບໍ່?\Nບໍ່ດອກ ຖ້າເຈົ້າເປັນສາຍຫວານ!
+Dialogue: 1,0:00:05.83,0:00:09.11,Cap,,0,0,0,,ນີ້ແມ່ນ Royal Victoria ຄຣີມຊີສ\Nຈາກອົດສະຕຣາລີ
+Dialogue: 1,0:00:09.11,0:00:13.68,Cap,,0,0,0,,ເຮັດຈາກນົມ ແລະ ຄຣີມ ຂ້າເຊື້ອແລ້ວ\Nໃສ່ເກືອ ແລະ ສານໃຫ້ຄວາມຄົງຕົວ
+Dialogue: 1,0:00:13.86,0:00:17.31,Cap,,0,0,0,,ເນື້ອແໜ້ນ ສີຂາວ\Nເອົາອອກຈາກຕູ້ເຢັນ ໃຊ້ໄດ້ທັນທີ
+Dialogue: 1,0:00:17.31,0:00:21.39,Cap,,0,0,0,,ແຕ່ລະວັງເດີ້ ບາງຄົນຊີມທີລະບ່ວງ\Nຈົນເກືອບບໍ່ພໍເຮັດເຄັກ!
+Dialogue: 1,0:00:21.57,0:00:24.32,Cap,,0,0,0,,ມາເຮັດຄຣີມຊີສໄອຊິງ\Nທາໜ້າຄັບເຄັກກັນ
+Dialogue: 1,0:00:24.32,0:00:29.00,Cap,,0,0,0,,ຕີຄຣີມຊີສກັບເນີຍ ແລະ ນ້ຳຕານໄອຊິງ\Nຈົນນຽນ ແລ້ວບີບໃສ່ຄັບເຄັກ
+Dialogue: 1,0:00:29.18,0:00:32.70,Cap,,0,0,0,,ຫຼື ທາເຂົ້າຈີ່ ທາແຄັກເກີ\Nເຮັດຊີສເຄັກ ກໍໄດ້ໝົດ
+Dialogue: 1,0:00:32.70,0:00:36.77,Cap,,0,0,0,,ຂະໜາດ 2 ກິໂລ ເໝາະສຳລັບ\Nຮ້ານເບເກີຣີ ຄາເຟ່ ແລະ ງານລ້ຽງ
+Dialogue: 1,0:00:36.95,0:00:40.05,Cap,,0,0,0,,ມີສ່ວນປະກອບຂອງນົມ\Nຄົນທີ່ແພ້ນົມຄວນຫຼີກລ່ຽງເດີ້
+Dialogue: 1,0:00:40.23,0:00:46.70,Cap,,0,0,0,,ສັ່ງຊື້ໄດ້ທີ່ goodsxfoods.com\Nທັງຂາຍຍົກ ແລະ ຂາຍຍ່ອຍ
+Dialogue: 1,0:00:46.70,0:00:49.29,Cap,,0,0,0,,ຫຼື ໂທ 020 5544 9973
+Dialogue: 1,0:00:49.47,0:00:51.96,Cap,,0,0,0,,ຢ່າລືມກົດຕິດຕາມເພຈ\Nເພື່ອສູດຂະໜົມໃໝ່ອີກເດີ້!

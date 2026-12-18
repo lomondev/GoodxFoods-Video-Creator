@@ -1,0 +1,331 @@
+{
+ "total": 56.3,
+ "cta_t0": 44.95,
+ "cta_pos": "top",
+ "cta_dim": 0.2,
+ "hook_title": "ຖາດຊີສ ງານປີໃໝ່",
+ "ai_note": "",
+ "sound": {
+  "kit": "/home/claude/dana/kit",
+  "music": "music-gxf-food-funk.mp3",
+  "music_gain": 0.28,
+  "ambience_gain": 0.3,
+  "auto_sfx": true,
+  "sfx": [
+   {
+    "at": 44.0,
+    "file": "sfx-twinkle.mp3",
+    "gain": 0.35
+   }
+  ]
+ },
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 2.76,
+   "clip": "C01-party",
+   "src": "C01-party.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 2.76,
+   "t1": 5.12,
+   "clip": "C02-board",
+   "src": "C02-board.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 5.12,
+   "t1": 7.04,
+   "clip": "C10-pretzel",
+   "src": "C10-pretzel.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 7.04,
+   "t1": 12.2,
+   "clip": "C03-score",
+   "src": "C03-score.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 12.2,
+   "t1": 15.57,
+   "clip": "C04-bake",
+   "src": "C04-bake.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 15.57,
+   "t1": 18.63,
+   "clip": "C05-pull",
+   "src": "C05-pull.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 18.63,
+   "t1": 20.96,
+   "clip": "C06-slice",
+   "src": "C06-slice.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 20.96,
+   "t1": 23.75,
+   "clip": "C07-shave",
+   "src": "C07-shave.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 23.75,
+   "t1": 25.86,
+   "clip": "C08-feta",
+   "src": "C08-feta.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 25.86,
+   "t1": 28.22,
+   "clip": "C02-board",
+   "src": "C02-board.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 28.22,
+   "t1": 30.67,
+   "clip": "C09-nuts",
+   "src": "C09-nuts.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 30.67,
+   "t1": 32.7,
+   "clip": "C10-pretzel",
+   "src": "C10-pretzel.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 32.7,
+   "t1": 35.34,
+   "clip": "C02-board",
+   "src": "C02-board.slow.mp4",
+   "in": 6.93
+  },
+  {
+   "t0": 35.34,
+   "t1": 38.07,
+   "clip": "C11-cheers",
+   "src": "C11-cheers.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 38.07,
+   "t1": 42.05,
+   "clip": "C06-slice",
+   "src": "C06-slice.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 42.05,
+   "t1": 44.95,
+   "clip": "C05-pull",
+   "src": "C05-pull.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 44.95,
+   "t1": 47.78,
+   "clip": "C07-shave",
+   "src": "C07-shave.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 47.78,
+   "t1": 51.96,
+   "clip": "C04-bake",
+   "src": "C04-bake.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 51.96,
+   "t1": 56.3,
+   "clip": "C11-cheers",
+   "src": "C11-cheers.slowflip.mp4",
+   "in": 0.0
+  }
+ ],
+ "cards": [
+  {
+   "t0": 7.04,
+   "t1": 18.63,
+   "text": "CAMEMBERT ກ່ອງໄມ້\\Nອົບຕາມຄຳແນະນຳໃນຊອງ",
+   "src": "ມີຂາຍທີ່ goodsxfoods.com"
+  },
+  {
+   "t0": 18.63,
+   "t1": 28.22,
+   "text": "BRIE · GOUDA\\NGRANA PADANO · FETA",
+   "src": "ມີຂາຍທີ່ goodsxfoods.com"
+  },
+  {
+   "t0": 28.22,
+   "t1": 38.07,
+   "text": "ROASTED ALMOND · APRICOT\\NPRETZEL · MARASCHINO",
+   "src": "ມີຂາຍທີ່ goodsxfoods.com"
+  },
+  {
+   "t0": 38.07,
+   "t1": 44.95,
+   "text": "ມີນົມ · ຖົ່ວ · ແປ້ງສາລີ\\Nຜູ້ແພ້ ກວດສ່ວນປະກອບກ່ອນ",
+   "src": "US FDA · Food Allergies"
+  },
+  {
+   "t0": 45.05,
+   "t1": 56.3,
+   "text": "goodsxfoods.com\\Nໂທ 020 5544 9973\\Nຂາຍຍົກ · ຂາຍຍ່ອຍ",
+   "src": "Camembert · Brie · Gouda · Grana Padano (goodsxfoods.com)"
+  }
+ ],
+ "cues": [
+  {
+   "start": 0.5,
+   "dur": 2.128,
+   "caps": [
+    "ງານລ້ຽງປີໃໝ່ ຈະເສີບຫຍັງດີ?"
+   ]
+  },
+  {
+   "start": 2.878,
+   "dur": 2.113,
+   "caps": [
+    "ຖາດຊີສ ຈັດງ່າຍ ສວຍ ແຊບ!"
+   ]
+  },
+  {
+   "start": 5.241,
+   "dur": 1.315,
+   "caps": [
+    "ມາເບິ່ງວິທີຈັດເລີຍ!"
+   ]
+  },
+  {
+   "start": 7.156,
+   "dur": 2.191,
+   "caps": [
+    "ເລີ່ມຈາກ CAMEMBERT ກ່ອງໄມ້"
+   ]
+  },
+  {
+   "start": 9.597,
+   "dur": 2.469,
+   "caps": [
+    "ກີດໜ້າຊີສ ລາດນ້ຳເຜິ້ງ"
+   ]
+  },
+  {
+   "start": 12.316,
+   "dur": 3.121,
+   "caps": [
+    "ອົບທັງກ່ອງ ປະມານ 15–20 ນາທີ"
+   ]
+  },
+  {
+   "start": 15.687,
+   "dur": 2.459,
+   "caps": [
+    "ຈຸ່ມແລ້ວ ຊີສຍືດ ຫອມໆ!"
+   ]
+  },
+  {
+   "start": 18.746,
+   "dur": 2.083,
+   "caps": [
+    "ຕັດ BRIE ກັບ GOUDA ເປັນຊິ້ນ"
+   ]
+  },
+  {
+   "start": 21.079,
+   "dur": 2.539,
+   "caps": [
+    "ຂູດ GRANA PADANO ເປັນແຜ່ນບາງ"
+   ]
+  },
+  {
+   "start": 23.869,
+   "dur": 1.866,
+   "caps": [
+    "ເພີ່ມ FETA ໃຫ້ສົດຊື່ນ"
+   ]
+  },
+  {
+   "start": 25.984,
+   "dur": 1.752,
+   "caps": [
+    "ຊີສຫຼາຍແບບ ຫຼາຍລົດຊາດ!"
+   ]
+  },
+  {
+   "start": 28.336,
+   "dur": 2.206,
+   "caps": [
+    "ວາງ ອັນມອນ ກັບ ໝາກແອັບຣິຄອດ"
+   ]
+  },
+  {
+   "start": 30.792,
+   "dur": 1.775,
+   "caps": [
+    "ເພີ່ມ ເປຣດເຊວ ກອບໆ"
+   ]
+  },
+  {
+   "start": 32.817,
+   "dur": 2.394,
+   "caps": [
+    "ໝາກເຊີຣີແດງ ເພີ່ມສີສັນ"
+   ]
+  },
+  {
+   "start": 35.461,
+   "dur": 2.133,
+   "caps": [
+    "ຖາດດຽວ ກິນໄດ້ທັງງານ!"
+   ]
+  },
+  {
+   "start": 38.194,
+   "dur": 3.73,
+   "caps": [
+    "ຊີສ ແລະ ຂອງກິນຫຼິ້ນ\\Nມີພ້ອມທີ່ GoodsxFoods"
+   ]
+  },
+  {
+   "start": 42.174,
+   "dur": 2.646,
+   "caps": [
+    "ເຈົ້າມັກຊີສແບບໃດທີ່ສຸດ? ບອກແດ່!"
+   ]
+  },
+  {
+   "start": 45.07,
+   "dur": 2.577,
+   "caps": [
+    "ສັ່ງເລີຍ goodsxfoods.com"
+   ]
+  },
+  {
+   "start": 47.897,
+   "dur": 3.927,
+   "caps": [
+    "ໂທ 020 5544 9973"
+   ]
+  },
+  {
+   "start": 52.075,
+   "dur": 2.673,
+   "caps": [
+    "ຂາຍຍົກ · ຂາຍຍ່ອຍ!"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Noto Sans Lao,40,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,4,1,2,44,44,230,1
+Style: Title,Noto Sans Lao,54,&H00FFFFFF,&H00FFFFFF,&H00226B3F,&H96000000,-1,0,0,0,100,100,0,0,3,16,0,8,40,40,230,1
+Style: Card,Noto Sans Lao,46,&H0000D7FF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,3,14,0,8,50,50,360,1
+Style: Src,Noto Sans Lao,22,&H00F0F0F0,&H00FFFFFF,&H00141414,&H8C000000,0,0,0,0,100,100,0,0,3,6,0,8,40,40,300,1
+Style: AI,Noto Sans Lao,18,&H00D0D0D0,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,2,0,3,24,24,40,1
+Style: CTA,Noto Sans Lao,58,&H00FFFFFF,&H00FFFFFF,&H00226B3F,&H96000000,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,375,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:03.60,Title,,0,0,0,,{\fad(150,250)}ຄົວຊອງ ຊັ້ນກອບ ເລີ່ມຈາກເນີຍແຜ່ນ
+Dialogue: 0,0:00:00.00,0:01:50.50,AI,,0,0,0,,
+Dialogue: 2,0:00:15.00,0:00:23.90,Card,,0,0,0,,{\fad(200,200)}ໄຂມັນ ≥ 82% · ນ້ຳ ≤ 16%\Nເນີຍນົມງົວ · ຝຣັ່ງ · 1 kg
+Dialogue: 2,0:00:15.00,0:00:23.90,Src,,0,0,0,,{\fad(200,200)}Fléchard spec 'Beurre Le Grand Tourage' · ກວດສະຫຼາກເທິງຊອງ
+Dialogue: 2,0:00:30.20,0:00:38.30,Card,,0,0,0,,{\fad(200,200)}ຈຸດລະລາຍ ~36 °C\Nໃຊ້ງານດີ 15–20 °C
+Dialogue: 2,0:00:30.20,0:00:38.30,Src,,0,0,0,,{\fad(200,200)}Fléchard spec 'Beurre Le Grand Tourage' · ກວດສະຫຼາກເທິງຊອງ
+Dialogue: 2,0:00:38.50,0:00:42.00,Card,,0,0,0,,{\fad(200,200)}ຄົວຊອງ · ປັງໂອຊັອກໂກລາ · ແປ້ງພັຟ
+Dialogue: 2,0:00:38.50,0:00:42.00,Src,,0,0,0,,{\fad(200,200)}newviet.vn (Fléchard Le Grand Tourage)
+Dialogue: 2,0:00:59.60,0:01:08.60,Card,,0,0,0,,{\fad(200,200)}ຕໍ່ 100 g: 743 kcal\Nໄຂມັນ 82 g (ອີ່ມຕົວ 56 g)
+Dialogue: 2,0:00:59.60,0:01:08.60,Src,,0,0,0,,{\fad(200,200)}Fléchard spec 'Beurre Le Grand Tourage' · ກວດສະຫຼາກເທິງຊອງ
+Dialogue: 2,0:01:14.30,0:01:17.80,Card,,0,0,0,,{\fad(200,200)}ມີນົມ = ສານກໍ່ພູມແພ້
+Dialogue: 2,0:01:14.30,0:01:17.80,Src,,0,0,0,,{\fad(200,200)}Fléchard spec 'Beurre Le Grand Tourage' · ກວດສະຫຼາກເທິງຊອງ · US FDA
+Dialogue: 2,0:01:18.00,0:01:25.30,Card,,0,0,0,,{\fad(200,200)}ແຊ່ແຂງ −18 °C ຫຼື ແຊ່ເຢັນ 2–6 °C\Nເປີດແລ້ວ ≤ 6 °C ໃນຊອງເດີມ
+Dialogue: 2,0:01:18.00,0:01:25.30,Src,,0,0,0,,{\fad(200,200)}Fléchard spec 'Beurre Le Grand Tourage' · ກວດສະຫຼາກເທິງຊອງ
+Dialogue: 3,0:01:37.00,0:01:50.50,CTA,,0,0,0,,{\fad(250,0)}goodsxfoods.com\Nໂທ 020 5544 9973\Nຂາຍຍົກ · ຂາຍຍ່ອຍ
+Dialogue: 2,0:01:37.00,0:01:50.50,Src,,0,0,0,,{\fad(200,200)}Fléchard Butter Sheet 1 kg · ₭449,000 (goodsxfoods.com)
+Dialogue: 1,0:00:01.00,0:00:05.41,Cap,,0,0,0,,ຢາກເຮັດຄົວຊອງ ໃຫ້ຊັ້ນກອບ\Nຫອມເນີຍ ຕ້ອງໃຊ້ຫຍັງ?
+Dialogue: 1,0:00:05.41,0:00:08.31,Cap,,0,0,0,,ຄຳຕອບ: ເນີຍແຜ່ນ ສຳລັບພັບແປ້ງ!
+Dialogue: 1,0:00:08.31,0:00:12.52,Cap,,0,0,0,,ມື້ນີ້ ພາມາຮູ້ຈັກ\NFléchard Le Grand Tourage
+Dialogue: 1,0:00:14.90,0:00:19.24,Cap,,0,0,0,,ເນີຍຈາກນົມງົວ\Nຜະລິດທີ່ຝຣັ່ງ ຂະໜາດ 1 kg
+Dialogue: 1,0:00:19.24,0:00:22.88,Cap,,0,0,0,,ໄຂມັນຢ່າງໜ້ອຍ 82%\Nນ້ຳບໍ່ເກີນ 16%
+Dialogue: 1,0:00:22.88,0:00:27.69,Cap,,0,0,0,,ເນື້ອແໜ້ນ ເນີຍຽນ\Nເໝາະກັບການພັບແປ້ງຫຼາຍຊັ້ນ
+Dialogue: 1,0:00:30.07,0:00:34.46,Cap,,0,0,0,,ຈຸດລະລາຍ ~36 °C\Nທົນໃນຫ້ອງທີ່ອຸ່ນ
+Dialogue: 1,0:00:34.46,0:00:37.29,Cap,,0,0,0,,ໃຊ້ງານດີທີ່ 15–20 °C
+Dialogue: 1,0:00:37.29,0:00:42.10,Cap,,0,0,0,,ຄົວຊອງ ປັງໂອຊັອກໂກລາ\Nແປ້ງພັຟ ໄດ້ໝົດ
+Dialogue: 1,0:00:44.48,0:00:48.58,Cap,,0,0,0,,ຫໍ່ແຜ່ນເນີຍໄວ້ໃນແປ້ງ\Nແລ້ວຄັນໃຫ້ບາງ
+Dialogue: 1,0:00:48.58,0:00:52.44,Cap,,0,0,0,,ພັບສາມທົບ ແຊ່ເຢັນ\Nເຮັດຊ້ຳຫຼາຍຮອບ
+Dialogue: 1,0:00:52.44,0:00:57.16,Cap,,0,0,0,,ອົບແລ້ວ ຊັ້ນບາງໆ\Nກອບນອກ ນຸ່ມໃນ ຫອມເນີຍ!
+Dialogue: 1,0:00:59.54,0:01:04.75,Cap,,0,0,0,,ໂພຊະນາການ ຕໍ່ 100 g\N(ເອກະສານຜູ້ຜະລິດ)
+Dialogue: 1,0:01:04.75,0:01:07.79,Cap,,0,0,0,,743 kcal · ໄຂມັນ 82 g
+Dialogue: 1,0:01:07.79,0:01:11.85,Cap,,0,0,0,,ວັດຖຸດິບເບເກີຣີ\Nໃຊ້ພໍດີຕາມສູດ
+Dialogue: 1,0:01:14.23,0:01:17.59,Cap,,0,0,0,,ມີນົມ ໃຜແພ້ນົມ ຫຼີກລ່ຽງເດີ້!
+Dialogue: 1,0:01:17.59,0:01:21.31,Cap,,0,0,0,,ແຊ່ແຂງ −18 °C\Nຫຼື ແຊ່ເຢັນ 2–6 °C
+Dialogue: 1,0:01:21.31,0:01:25.39,Cap,,0,0,0,,ເປີດແລ້ວ ເກັບໃນຊອງເດີມ\Nບໍ່ເກີນ 6 °C
+Dialogue: 1,0:01:27.77,0:01:31.64,Cap,,0,0,0,,ຮ້ານເບເກີຣີ ຮ້ານກາເຟ\Nຫຼື ເຮັດຂາຍຢູ່ບ້ານ
+Dialogue: 1,0:01:31.64,0:01:34.59,Cap,,0,0,0,,ຮ້ອນໆ ຈາກເຕົາ\Nຫອມທົ່ວຮ້ານເລີຍ!
+Dialogue: 1,0:01:36.97,0:01:40.80,Cap,,0,0,0,,ສັ່ງໄດ້ທີ່ goodsxfoods.com
+Dialogue: 1,0:01:40.80,0:01:43.75,Cap,,0,0,0,,ຫຼື ໂທ 020 5544 9973
+Dialogue: 1,0:01:43.75,0:01:47.59,Cap,,0,0,0,,ຂາຍຍົກ · ຂາຍຍ່ອຍ ສັ່ງເລີຍ!

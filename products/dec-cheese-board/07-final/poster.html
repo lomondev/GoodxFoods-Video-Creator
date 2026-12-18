@@ -1,0 +1,57 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:PHET;src:url(PhetsarathOT-Regular.ttf);font-weight:400}
+*{margin:0;padding:0;box-sizing:border-box;font-synthesis:none}
+:root{--gold:#F2C14E;--cream:#FFF6E6;--ink:#1b120b;--green:#2E7D4F}
+body{width:var(--w);height:var(--h);font-family:PHET;font-weight:400;color:var(--cream);overflow:hidden;position:relative;background:#140d08}
+.bg{position:absolute;inset:0;background:url(bgblur.jpg) center/cover;opacity:.55}
+.shade{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 30%,rgba(20,13,8,.35),rgba(20,13,8,.92) 75%),linear-gradient(180deg,rgba(20,13,8,.85),rgba(20,13,8,.2) 30%,rgba(20,13,8,.9))}
+.conf{position:absolute;inset:0;background-image:radial-gradient(circle,rgba(242,193,78,.9) 2px,transparent 2.5px),radial-gradient(circle,rgba(255,246,230,.6) 1.5px,transparent 2px);background-size:97px 89px,61px 73px;background-position:0 0,30px 40px;opacity:.35;mask-image:linear-gradient(180deg,#000 0,transparent 28%,transparent 75%,#000 100%)}
+.wrap{position:absolute;inset:0;padding:48px 60px;display:flex;flex-direction:column}
+.head{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:16px;font-size:36px}
+.brand img{height:76px}
+.phone{font-size:32px;opacity:.95}
+.kick{align-self:flex-start;margin-top:var(--gap1);background:var(--green);border-radius:999px;padding:10px 28px;font-size:30px}
+h1{font-weight:400;font-size:var(--t1);line-height:1.25;margin-top:14px;text-shadow:0 4px 18px rgba(0,0,0,.5)}
+.sub{align-self:flex-start;margin-top:10px;background:var(--gold);color:var(--ink);border-radius:16px;padding:6px 26px 10px;font-size:var(--t2);transform:rotate(-1.5deg);box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.photos{flex:none;margin-top:var(--gap2);display:grid;grid-template-columns:1.85fr 1fr;gap:18px;height:var(--ph)}
+.photos{grid-template-rows:minmax(0,1fr)}.photos .r{display:grid;grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:18px;min-height:0}
+.ph{min-height:0;height:100%;border-radius:26px;overflow:hidden;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.55);border:3px solid rgba(242,193,78,.55)}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph span{position:absolute;left:14px;bottom:14px;background:rgba(20,13,8,.78);border-radius:12px;padding:4px 14px 8px;font-size:24px}
+.steps{margin-top:var(--gap2);display:var(--steps);flex-direction:column;gap:14px}
+.step{display:flex;gap:18px;align-items:center;font-size:32px}
+.step b{font-weight:400;flex:none;width:54px;height:54px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:30px}
+.chips{margin-top:var(--gap2);display:flex;flex-wrap:wrap;gap:12px}
+.chip{background:rgba(255,246,230,.12);border:2px solid rgba(242,193,78,.7);border-radius:999px;padding:6px 22px 10px;font-size:28px}
+.chip.g{border-color:rgba(255,246,230,.35)}
+.spacer{flex:1}
+.cta{background:var(--cream);color:var(--ink);border-radius:26px;padding:18px 30px 22px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+.cta .l{font-size:40px;line-height:1.3}
+.cta .l small{display:block;font-size:28px;opacity:.75}
+.cta .r{background:var(--green);color:#fff;border-radius:18px;padding:10px 22px 14px;font-size:30px;text-align:center;line-height:1.3}
+.note{margin-top:14px;font-size:22px;opacity:.75;text-align:center}
+</style></head><body>
+<div class="bg"></div><div class="shade"></div><div class="conf"></div>
+<div class="wrap">
+ <div class="head"><div class="brand"><img src="logo.png">GoodsxFoods</div><div class="phone">ໂທ 020 5544 9973</div></div>
+ <div class="kick">ໄອເດຍງານລ້ຽງປີໃໝ່ 2027</div>
+ <h1>ຖາດຊີສ ງານລ້ຽງປີໃໝ່</h1>
+ <div class="sub">ຈັດງ່າຍ ສວຍ ແຊບ!</div>
+ <div class="photos">
+  <div class="ph"><img src="hero.jpg"><span>ຖາດຊີສ ພ້ອມເສີບ</span></div>
+  <div class="r"><div class="ph"><img src="bake.jpg"><span>Camembert ອົບ</span></div><div class="ph"><img src="pull.jpg"><span>ຊີສຍືດ ຫອມໆ</span></div></div>
+ </div>
+ <div class="steps">
+  <div class="step"><b>1</b>ອົບ Camembert ທັງກ່ອງ ປະມານ 15–20 ນາທີ</div>
+  <div class="step"><b>2</b>ຕັດ Brie ກັບ Gouda · ຂູດ Grana Padano · ເພີ່ມ Feta</div>
+  <div class="step"><b>3</b>ວາງອັນມອນ ໝາກແອັບຣິຄອດ ເປຣດເຊວ ໝາກເຊີຣີ</div>
+ </div>
+ <div class="chips">
+  <div class="chip">Camembert ກ່ອງໄມ້</div><div class="chip">Brie</div><div class="chip">Gouda</div><div class="chip">Grana Padano</div><div class="chip">Feta</div>
+  <div class="chip g">ອັນມອນ</div><div class="chip g">Apricot</div><div class="chip g">Pretzel</div><div class="chip g">Maraschino</div>
+ </div>
+ <div class="spacer"></div>
+ <div class="cta"><div class="l">ສັ່ງໄດ້ທີ່ goodsxfoods.com<small>ໂທ 020 5544 9973</small></div><div class="r">ຂາຍຍົກ<br>ຂາຍຍ່ອຍ</div></div>
+ <div class="note">ມີນົມ ຖົ່ວ ແລະ ແປ້ງສາລີ · ຜູ້ແພ້ອາຫານ ກວດສ່ວນປະກອບກ່ອນ · ອົບຕາມຄຳແນະນຳໃນຊອງ</div>
+</div></body></html>

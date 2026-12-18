@@ -1,0 +1,306 @@
+{
+ "total": 114.3,
+ "cta_t0": 98.97,
+ "cta_pos": "top",
+ "cta_dim": 0.2,
+ "hook_title": "ແຜ່ນແຣັບ 8 ແບບ",
+ "ai_note": "",
+ "sound": {
+  "kit": "/home/claude/dana/kit",
+  "music": "music-gxf-food-funk.mp3",
+  "music_gain": 0.3,
+  "ambience_gain": 0.35,
+  "auto_sfx": true,
+  "sfx": [
+   {
+    "at": 97.0,
+    "file": "sfx-twinkle.mp3",
+    "gain": 0.35
+   }
+  ]
+ },
+ "shots": [
+  {
+   "t0": 0.0,
+   "t1": 5.19,
+   "clip": "W01-roll",
+   "src": "W01-roll.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 5.19,
+   "t1": 8.53,
+   "clip": "W08-breakfast",
+   "src": "W08-breakfast.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 8.53,
+   "t1": 15.0,
+   "clip": "W02-stack",
+   "src": "W02-stack.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 15.0,
+   "t1": 18.3,
+   "clip": "W03-chives",
+   "src": "W03-chives.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 18.3,
+   "t1": 21.59,
+   "clip": "W04-chia",
+   "src": "W04-chia.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 21.59,
+   "t1": 24.88,
+   "clip": "W05-garlic",
+   "src": "W05-garlic.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 24.88,
+   "t1": 29.09,
+   "clip": "W02-stack",
+   "src": "W02-stack.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 29.09,
+   "t1": 32.99,
+   "clip": "W01-roll",
+   "src": "W01-roll.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 32.99,
+   "t1": 37.98,
+   "clip": "W10-cafe",
+   "src": "W10-cafe.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 37.98,
+   "t1": 42.55,
+   "clip": "W06-pan",
+   "src": "W06-pan.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 42.55,
+   "t1": 45.05,
+   "clip": "W02-stack",
+   "src": "W02-stack.slow.mp4",
+   "in": 7.09
+  },
+  {
+   "t0": 45.05,
+   "t1": 50.58,
+   "clip": "W07-fill",
+   "src": "W07-fill.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 50.58,
+   "t1": 55.47,
+   "clip": "W01-roll",
+   "src": "W01-roll.slow.mp4",
+   "in": 4.69
+  },
+  {
+   "t0": 55.47,
+   "t1": 58.7,
+   "clip": "W08-breakfast",
+   "src": "W08-breakfast.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 58.7,
+   "t1": 63.06,
+   "clip": "W09-quesadilla",
+   "src": "W09-quesadilla.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 63.06,
+   "t1": 67.73,
+   "clip": "W11-truck",
+   "src": "W11-truck.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 67.73,
+   "t1": 71.09,
+   "clip": "W10-cafe",
+   "src": "W10-cafe.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 71.09,
+   "t1": 77.45,
+   "clip": "W12-buffet",
+   "src": "W12-buffet.slow.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 77.45,
+   "t1": 82.28,
+   "clip": "W02-stack",
+   "src": "W02-stack.slowflip.mp4",
+   "in": 4.76
+  },
+  {
+   "t0": 82.28,
+   "t1": 86.53,
+   "clip": "W06-pan",
+   "src": "W06-pan.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 86.53,
+   "t1": 94.03,
+   "clip": "W04-chia",
+   "src": "W04-chia.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 94.03,
+   "t1": 99.17,
+   "clip": "W01-roll",
+   "src": "W01-roll.slowflip.mp4",
+   "in": 4.44
+  },
+  {
+   "t0": 99.17,
+   "t1": 103.62,
+   "clip": "W10-cafe",
+   "src": "W10-cafe.slow.mp4",
+   "in": 5.13
+  },
+  {
+   "t0": 103.62,
+   "t1": 108.53,
+   "clip": "W09-quesadilla",
+   "src": "W09-quesadilla.slowflip.mp4",
+   "in": 0.0
+  },
+  {
+   "t0": 108.53,
+   "t1": 114.3,
+   "clip": "W08-breakfast",
+   "src": "W08-breakfast.slow.mp4",
+   "in": 3.81
+  }
+ ],
+ "cards": [
+  {
+   "t0": 15.2,
+   "t1": 23.1,
+   "text": "MISSION WRAPS\\NONION & CHIVES · GRAINS\\NGARLIC · CHIA SEED",
+   "src": "goodsxfoods.com"
+  },
+  {
+   "t0": 25.08,
+   "t1": 32.99,
+   "text": "QUIX: ORIGINAL 8\" · GARLIC 360g\\NSIGNATURE: WRAP 6\" 360g\\NTORTILLA PLAIN 6\"",
+   "src": "goodsxfoods.com"
+  },
+  {
+   "t0": 77.65,
+   "t1": 86.53,
+   "text": "ຕໍຕີຢາແປ້ງ 100 g: 297 kcal\\Nໂປຣຕີນ 8 g · ຄາໂບໄຮເດຣດ 49.3 g",
+   "src": "USDA FoodData Central #167535 · ຂໍ້ມູນທົ່ວໄປ"
+  },
+  {
+   "t0": 86.53,
+   "t1": 92.2,
+   "text": "ແປ້ງສາລີ (ທົ່ວໄປ)\\Nກວດສ່ວນປະກອບໃນຊອງ",
+   "src": "US FDA · Food Allergies"
+  },
+  {
+   "t0": 99.17,
+   "t1": 114.3,
+   "text": "goodsxfoods.com\\Nໂທ 020 5544 9973\\Nຂາຍຍົກ · ຂາຍຍ່ອຍ",
+   "src": "Mission · Quix · Signature Wraps (goodsxfoods.com)"
+  }
+ ],
+ "cues": [
+  {
+   "start": 1.0,
+   "dur": 12.2,
+   "caps": [
+    "ມື້ເຊົ້າຟ້າວ ຢາກກິນໃຫ້ອີ່ມ\\Nແຊບ ແລະ ໄວ ເຮັດແນວໃດດີ?",
+    "ແຜ່ນແຣັບ ມ້ວນແລ້ວ ກິນໄດ້ເລີຍ!",
+    "ແຜ່ນແຣັບ 8 ແບບ ທີ່ GoodsxFoods"
+   ]
+  },
+  {
+   "start": 15.0,
+   "dur": 8.082,
+   "caps": [
+    "MISSION WRAPS · 4 ລົດຊາດ",
+    "ຫົວຜັກບົ່ວ & ຕົ້ນຫອມ · ທັນຍະພືດ",
+    "ກະທຽມ · ເມັດຊຽ"
+   ]
+  },
+  {
+   "start": 24.88,
+   "dur": 11.294,
+   "caps": [
+    "QUIX: ແບບດັ້ງເດີມ 8\" · ກະທຽມ 360g",
+    "SIGNATURE: ແບບ 6\" ສອງຊະນິດ",
+    "ຂະໜາດນ້ອຍ ຫຼື ໃຫຍ່\\Nເລືອກໄດ້ຕາມເມນູ"
+   ]
+  },
+  {
+   "start": 37.98,
+   "dur": 10.808,
+   "caps": [
+    "ອຸ່ນໃນກະທະແຫ້ງ ທັງສອງດ້ານ",
+    "ແຜ່ນຈະນຸ່ມ ພັບງ່າຍຂຶ້ນ",
+    "ໃສ່ໄສ້ທີ່ມັກ ມ້ວນໃຫ້ແໜ້ນ\\Nພ້ອມກິນ"
+   ]
+  },
+  {
+   "start": 50.58,
+   "dur": 10.674,
+   "caps": [
+    "ໄກ່ປີ້ງ + ຜັກສະຫຼັດ\\Nອາຫານສວາຍ",
+    "ໄຂ່ · ຊີສ · ໄສ້ກອກ\\Nອາຫານເຊົ້າ",
+    "ຈີ່ກັບຊີສ\\Nກອບນອກ ຍືດໃນ"
+   ]
+  },
+  {
+   "start": 63.06,
+   "dur": 12.592,
+   "caps": [
+    "ຮ້ານກາເຟ ຮ້ານອາຫານ\\Nລົດຂາຍອາຫານ ໃຊ້ໄດ້ທຸກມື້",
+    "ເມນູໃໝ່ຫຼາຍແບບ\\Nຈາກແຜ່ນດຽວ",
+    "ໂຮງແຮມ ບຸບເຟ່\\Nມຸມແຣັບ ເລືອກໄສ້ເອງ"
+   ]
+  },
+  {
+   "start": 77.45,
+   "dur": 14.78,
+   "caps": [
+    "ຂໍ້ມູນ USDA\\Nຕໍຕີຢາແປ້ງ 100 g",
+    "ພະລັງງານ ປະມານ 297 kcal",
+    "ສ່ວນຫຼາຍເຮັດຈາກແປ້ງສາລີ\\Nຜູ້ທີ່ແພ້ ກວດເບິ່ງຊອງກ່ອນ"
+   ]
+  },
+  {
+   "start": 94.03,
+   "dur": 17.246,
+   "caps": [
+    "ເປີດຊອງແລ້ວ ປິດໃຫ້ແໜ້ນ\\Nເກັບຕາມທີ່ບອກໃນຊອງ",
+    "ມີພ້ອມທີ່ goodsxfoods.com",
+    "ຫຼື ໂທ 020 5544 9973",
+    "ຂາຍຍົກ · ຂາຍຍ່ອຍ ສັ່ງໄດ້ເລີຍ!"
+   ]
+  }
+ ]
+}

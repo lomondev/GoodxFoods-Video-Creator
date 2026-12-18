@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Noto Sans Lao,40,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,1,4,1,2,44,44,230,1
+Style: Title,Noto Sans Lao,54,&H00FFFFFF,&H00FFFFFF,&H00226B3F,&H96000000,-1,0,0,0,100,100,0,0,3,16,0,8,40,40,150,1
+Style: Card,Noto Sans Lao,46,&H0000D7FF,&H00FFFFFF,&H00141414,&H96000000,-1,0,0,0,100,100,0,0,3,14,0,8,50,50,360,1
+Style: Src,Noto Sans Lao,22,&H00F0F0F0,&H00FFFFFF,&H00141414,&H8C000000,0,0,0,0,100,100,0,0,3,6,0,8,40,40,110,1
+Style: AI,Noto Sans Lao,18,&H00D0D0D0,&H00FFFFFF,&H00141414,&H96000000,0,0,0,0,100,100,0,0,1,2,0,3,24,24,40,1
+Style: CTA,Noto Sans Lao,58,&H00FFFFFF,&H00FFFFFF,&H00226B3F,&H96000000,-1,0,0,0,100,100,0,0,3,18,0,8,40,40,330,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 3,0:00:00.00,0:00:03.60,Title,,0,0,0,,{\fad(150,250)}ຄຣີມຊີສ Anchor\Nເຮັດຊີສເຄັກ ນຽນແທ້ບໍ່?
+Dialogue: 0,0:00:00.00,0:01:04.00,AI,,0,0,0,,ພາບປະກອບສ້າງດ້ວຍ AI · ຮູບສິນຄ້າຈິງ
+Dialogue: 2,0:00:04.70,0:00:09.30,Card,,0,0,0,,{\fad(200,200)}Anchor Cream Cheese\NTraditional Style · 1 kg
+Dialogue: 2,0:00:04.70,0:00:09.30,Src,,0,0,0,,{\fad(200,200)}ຂໍ້ມູນຈາກກ່ອງສິນຄ້າ · Made in New Zealand
+Dialogue: 2,0:00:09.60,0:00:14.30,Card,,0,0,0,,{\fad(200,200)}ນົມສົດ · ຄຣີມ · ເກືອ\Nເຊື້ອຈຸລິນຊີ · ສານໃຫ້ຄວາມຄົງຕົວ (INS 410)
+Dialogue: 2,0:00:09.60,0:00:14.30,Src,,0,0,0,,{\fad(200,200)}Anchor Food Professionals (ID) · ສ່ວນປະກອບ
+Dialogue: 2,0:00:14.60,0:00:18.90,Card,,0,0,0,,{\fad(200,200)}Excellent bake stability
+Dialogue: 2,0:00:14.60,0:00:18.90,Src,,0,0,0,,{\fad(200,200)}ຂໍ້ຄວາມເທິງກ່ອງ · ແຕກ ແລະ ຍຸບໜ້ອຍ (Anchor Food Professionals)
+Dialogue: 2,0:00:19.20,0:00:22.00,Src,,0,0,0,,{\fad(200,200)}Anchor Food Professionals · ບໍ່ອ່ອນເຫຼວ ບໍ່ໜຽວ ທີ່ອຸນຫະພູມຫ້ອງ
+Dialogue: 2,0:00:22.30,0:00:26.50,Src,,0,0,0,,{\fad(200,200)}ຄຳແນະນຳຜູ້ຜະລິດ: ໃຫ້ອຸ່ນເທົ່າອຸນຫະພູມຫ້ອງກ່ອນຕີ
+Dialogue: 2,0:00:39.90,0:00:44.30,Card,,0,0,0,,{\fad(200,200)}30 g ≈ 105 kcal\Nໄຂມັນອີ່ມຕົວ 6.2 g
+Dialogue: 2,0:00:39.90,0:00:44.30,Src,,0,0,0,,{\fad(200,200)}Anchor Food Professionals (ID) · ຕາຕະລາງໂພຊະນາການ
+Dialogue: 2,0:00:44.50,0:00:48.80,Card,,0,0,0,,{\fad(200,200)}ມີສ່ວນປະກອບຂອງນົມ
+Dialogue: 2,0:00:44.50,0:00:48.80,Src,,0,0,0,,{\fad(200,200)}Anchor Food Professionals · Contains milk and dairy products
+Dialogue: 2,0:00:49.10,0:00:53.90,Card,,0,0,0,,{\fad(200,200)}ເກັບ 4°C · ຫ້າມແຊ່ແຂງ\Nເປີດແລ້ວໃຊ້ພາຍໃນ 7 ມື້
+Dialogue: 2,0:00:49.10,0:00:53.90,Src,,0,0,0,,{\fad(200,200)}Anchor Food Professionals · Storage
+Dialogue: 3,0:00:54.20,0:01:04.00,CTA,,0,0,0,,{\fad(250,0)}goodsxfoods.com\Nຂາຍຍົກ · ຂາຍຍ່ອຍ
+Dialogue: 2,0:00:54.20,0:01:04.00,Src,,0,0,0,,{\fad(200,200)}ຂໍ້ມູນ: ກ່ອງສິນຄ້າ ແລະ anchorfoodprofessionals.com
+Dialogue: 1,0:00:00.40,0:00:04.37,Cap,,0,0,0,,ຄຣີມຊີສ Anchor ເຮັດຊີສເຄັກ\Nໄດ້ເນື້ອນຽນແທ້ບໍ່? ມາເບິ່ງກັນເດີ້!
+Dialogue: 1,0:00:04.55,0:00:08.91,Cap,,0,0,0,,Anchor ຄຣີມຊີສ ສູດດັ້ງເດີມ\Nຂະໜາດ 1 kg ຜະລິດຢູ່ນິວຊີແລນ
+Dialogue: 1,0:00:08.91,0:00:14.26,Cap,,0,0,0,,ເຮັດຈາກນົມສົດ ແລະ ຄຣີມ ທີ່ຜ່ານການຂ້າເຊື້ອ\Nໃສ່ເກືອ ແລະ ເຊື້ອຈຸລິນຊີ
+Dialogue: 1,0:00:14.44,0:00:17.67,Cap,,0,0,0,,ຈຸດເດັ່ນ ອົບແລ້ວເນື້ອນຽນ\Nແຕກ ແລະ ຍຸບໜ້ອຍ
+Dialogue: 1,0:00:17.67,0:00:21.97,Cap,,0,0,0,,ວາງໄວ້ອຸນຫະພູມຫ້ອງ ກໍບໍ່ອ່ອນເຫຼວ\Nບໍ່ໜຽວມື ເຮັດງານງ່າຍ
+Dialogue: 1,0:00:22.15,0:00:27.62,Cap,,0,0,0,,ມາລອງເຮັດຊີສເຄັກອົບກັນ\Nຕີຄຣີມຊີສທີ່ອຸ່ນເທົ່າຫ້ອງ ໃຫ້ນຽນກ່ອນ
+Dialogue: 1,0:00:27.62,0:00:32.42,Cap,,0,0,0,,ໃສ່ໄຂ່ ນ້ຳຕານ ແລ້ວເທລົງພິມ\Nທີ່ມີພື້ນບິສກິດ ອົບຈົນສຸກ
+Dialogue: 1,0:00:32.60,0:00:35.61,Cap,,0,0,0,,ໜ້າຊີສເຄັກນຽນສວຍ\Nຕັດອອກມາ ເນື້ອນຸ້ມໆ
+Dialogue: 1,0:00:35.61,0:00:39.56,Cap,,0,0,0,,ໃຊ້ໄດ້ທັງຫວານ ແລະ ຄາວ\Nທາເບເກິນ ຫຼື ເຮັດຊອດກໍໄດ້
+Dialogue: 1,0:00:39.74,0:00:43.55,Cap,,0,0,0,,30 g ມີ 105 kcal\Nໄຂມັນອີ່ມຕົວ 6 g
+Dialogue: 1,0:00:43.55,0:00:48.79,Cap,,0,0,0,,ມີສ່ວນປະກອບຂອງນົມ\Nຄົນທີ່ແພ້ນົມຄວນຫຼີກລ່ຽງເດີ້
+Dialogue: 1,0:00:48.97,0:00:53.90,Cap,,0,0,0,,ເກັບໃນຕູ້ເຢັນ 4°C ຫ້າມແຊ່ແຂງ\Nເປີດແລ້ວໃຊ້ໃຫ້ໝົດພາຍໃນ 7 ມື້
+Dialogue: 1,0:00:54.08,0:00:58.06,Cap,,0,0,0,,ສັ່ງຊື້ໄດ້ທີ່ goodsxfoods.com\Nທັງຂາຍຍົກ ແລະ ຂາຍຍ່ອຍ
+Dialogue: 1,0:00:58.06,0:01:01.40,Cap,,0,0,0,,ຢ່າລືມກົດຕິດຕາມເພຈ\Nເພື່ອສູດອາຫານໃໝ່ອີກເດີ້!
